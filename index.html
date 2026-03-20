@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simon Game - Interactive Memory Challenge</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts for premium look -->
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body class="dark-mode">
+    <div class="background-animation" id="bg-anim"></div>
+    
+    <header>
+        <div class="controls-top">
+            <button id="dark-mode-toggle" class="btn-icon" title="Toggle Dark Mode">
+                <span class="icon">🌙</span>
+            </button>
+        </div>
+        <h1 id="level-title">Simon Game</h1>
+        <div class="stats">
+            <p>Level: <span id="current-level">1</span></p>
+            <p>High Score: <span id="high-score">0</span></p>
+        </div>
+    </header>
+
+    <main class="game-container">
+        <div class="simon-board">
+            <div class="btn green" id="green" type="button"></div>
+            <div class="btn red" id="red" type="button"></div>
+            <div class="btn yellow" id="yellow" type="button"></div>
+            <div class="btn blue" id="blue" type="button"></div>
+            
+            <div class="center-controls">
+                <button id="start-btn" class="main-btn">Start Game</button>
+            </div>
+        </div>
+    </main>
+
+    <div id="game-over-modal" class="modal hidden">
+        <div class="modal-content">
+            <h2>GAME OVER!</h2>
+            <p>You reached Level <span id="final-score">0</span></p>
+            <button id="restart-btn" class="main-btn">Play Again</button>
+        </div>
+    </div>
+
+    <footer>
+        <p>Press any key or click Start to begin</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
